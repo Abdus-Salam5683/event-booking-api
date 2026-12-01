@@ -1,3 +1,6 @@
+-- Event & Ticket Booking Platform - database schema (PostgreSQL)
+-- Run once against your database:  psql "$DATABASE_URL" -f schema.sql
+-- or: npm run db:setup
 
 CREATE TABLE IF NOT EXISTS users (
   id          SERIAL PRIMARY KEY,
