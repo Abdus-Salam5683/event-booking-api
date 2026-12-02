@@ -5,6 +5,7 @@ import { idParamSchema } from "../../utils/commonValidation";
 import { bookingController } from "./booking.controller";
 import { bookingValidation } from "./booking.validation";
 
+
 const router = Router();
 
 router.post(
@@ -13,6 +14,8 @@ router.post(
   validateRequest({ body: bookingValidation.createBookingSchema }),
   bookingController.bookTickets,
 );
+
+
 
 router.get("/", auth(), bookingController.getMyBookings);
 
