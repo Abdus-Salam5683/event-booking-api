@@ -2,8 +2,6 @@ import { pool } from "../../config/db";
 
 export type BookingStatus = "confirmed" | "cancelled";
 
-
-
 export type BookingRow = {
   id: number;
   event_id: number;
