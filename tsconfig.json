@@ -13,6 +13,6 @@
     "resolveJsonModule": true,
     "verbatimModuleSyntax": true
   },
-  "include": ["src/**/*"],
+  "include": ["src/**/*", "src/middleware/express.d.ts"],
   "exclude": []
 }
