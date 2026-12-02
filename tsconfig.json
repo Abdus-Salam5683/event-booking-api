@@ -17,6 +17,3 @@
   "include": ["src/**/*"],
   "exclude": []
 }
-
-
-// tsconfig.json
