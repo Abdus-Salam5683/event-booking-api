@@ -10,3 +10,5 @@ export const pool = new Pool({
 pool.on("error", (error) => {
   console.error("Unexpected PostgreSQL pool error:", error.message);
 });
+
+// src/config/db.ts

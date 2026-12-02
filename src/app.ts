@@ -25,3 +25,6 @@ app.use(notFound);
 app.use(globalErrorHandler);
 
 export default app;
+
+
+// src/app.ts
